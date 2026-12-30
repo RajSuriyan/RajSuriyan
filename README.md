@@ -9,7 +9,7 @@ I'm a software engineer focused on building software applications, solving engin
 - 💻 Currently working as a Full Stack Developer.
 - 🌐 Developing applications across frontend, backend, and database layers.
 - ⚙️ Interested in backend engineering, system design, and distributed systems.
-- 🤖 Background in embedded software validation and Python-based test automation.
+- 🤖 Background in embedded software development and Python-based test automation.
 - 🧠 Enjoy debugging complex problems and building solutions that address real-world engineering challenges.
 
 ### Technical Skills & Interests
