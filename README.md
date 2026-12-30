@@ -18,7 +18,7 @@ I'm a software engineer focused on building software applications, solving engin
 - **Frontend:** Angular, React, HTML, CSS
 - **Backend:** Java, Spring Boot, Node.js, Express
 - **Databases & Caching:** MongoDB, Redis, SQL
-- **Embedded Systems:** Firmware validation, sensor systems, hardware-software integration
+- **Embedded Systems:** Firmware Development, Firmware validation, sensor systems, hardware-software integration
 - **Tools:** Git, Docker, VS Code
 
 ### Projects
